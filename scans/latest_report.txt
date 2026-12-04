@@ -1,28 +1,34 @@
 Downloading 112 stocks from Yahoo Finance...
 
 ====================================================================================================
-HALAL DIP SCAN  03.12.2026 03:27   (112 of 112 stocks with data)
+HALAL DIP SCAN  04.12.2026 04:58   (112 of 112 stocks with data)
 ====================================================================================================
 
 SIGNALS  (RSI < 35, week <= -4.0%, ABOVE 200-day line)  -> send to Claude:
   none today
 
 QUICK DIP SIGNALS (N1: Tier A + HiBeta only, RSI(2) < 10, ABOVE 200-day line)  -> send to Claude:
-  none today
+  AAPL       Apple                      RSI  47.9   week   -2.5%   +13.3% vs 200d Tier A (1500)   RSI(2) 6.2
+  SAP        SAP SE                     RSI  35.1   week   -3.4%   +5.5% vs 200d  Tier A (1500)   RSI(2) 8.2
 
 OVERSOLD BUT BELOW 200-day line (downtrend - NO BUY):
-  AMBA       Ambarella                  RSI  30.4   week  -15.1%   -42.9% vs 200d Tier B (750)
-  1810.HK    Xiaomi                     RSI  34.4   week   -7.8%   -14.5% vs 200d Tier -
+  1211.HK    BYD                        RSI  25.2   week   -6.7%   -36.5% vs 200d Tier -
+  1810.HK    Xiaomi                     RSI  32.9   week  -13.2%   -15.7% vs 200d Tier -
 
 WATCH  (uptrend, RSI < 40 or week <= -4.0%, not a full signal yet):
+  SAP        SAP SE                     RSI  35.1   week   -3.4%   +5.5% vs 200d  Tier A (1500)
   TEAM       Atlassian                  RSI  35.8   week    2.8%   +18.2% vs 200d Tier -
-  SAP        SAP SE                     RSI  37.4   week   -1.6%   +7.2% vs 200d  Tier A (1500)
-  4543.T     Terumo                     RSI  51.5   week   -5.6%   +12.4% vs 200d Tier -
+  WCN        Waste Connections          RSI  43.6   week   -4.9%   +7.8% vs 200d  Tier -
+  DOCU       DocuSign                   RSI  47.0   week   -5.0%   +32.8% vs 200d Tier -
 
 SETUPS  (uptrend, price 0-8.0% above 200-day line, RSI <= 45):
-  SAP        SAP SE                     RSI  37.4   week   -1.6%   +7.2% vs 200d  Tier A (1500)
+  ADSK       Autodesk                   RSI  41.5   week   -3.9%   +1.1% vs 200d  Tier HiBeta (1000)
+  XOM        Exxon Mobil                RSI  43.4   week    2.1%   +3.8% vs 200d  Tier -
+  SAP        SAP SE                     RSI  35.1   week   -3.4%   +5.5% vs 200d  Tier A (1500)
+  JNJ        Johnson & Johnson          RSI  43.4   week   -3.5%   +5.9% vs 200d  Tier -
+  WCN        Waste Connections          RSI  43.6   week   -4.9%   +7.8% vs 200d  Tier -
 
-Full table saved to scans/scan_2026-12-03.csv
+Full table saved to scans/scan_2026-12-04.csv
 
 Reminder: confirm every signal in TradingView/Trade Republic and check the news before buying.
 Exit plan: sell limit +5%. Not reached within 20 trading days (~4 weeks) -> sell.
